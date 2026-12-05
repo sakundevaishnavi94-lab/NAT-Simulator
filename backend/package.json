@@ -1,0 +1,14 @@
+{
+  "name": "nat-simulator-backend",
+  "version": "1.0.0",
+  "description": "Virtual NAT/PAT Gateway & Simulation Engine",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
